@@ -2,19 +2,19 @@
 
 Windows x64 分集视频制作工作台。这里提供官方安装包、文件校验和与版本说明。
 
-**[下载最新正式版](https://github.com/chenlinning/VideoProd-Studio-Releases/releases/latest)**　·　[查看所有版本](https://github.com/chenlinning/VideoProd-Studio-Releases/releases)
+**[主站下载最新版](https://ximoai.cn/VideoProd/updates)**　·　[校验清单](https://ximoai.cn/VideoProd/updates/SHA256SUMS.txt)　·　[GitHub 备用下载](https://github.com/chenlinning/VideoProd-Studio-Releases/releases/latest)　·　[查看所有版本](https://github.com/chenlinning/VideoProd-Studio-Releases/releases)
 
 ## 安装与更新
 
-1. 在发行页的 Assets 中下载 `VideoProd-Studio-Setup-版本号.exe` 和 `SHA256SUMS.txt`。页面自动生成的 Source code 压缩包不能用于安装。
-2. 安装包暂未签名。请在下载目录用 PowerShell 计算文件的 SHA-256，确认与同版校验清单一致后再运行。例如，核对 1.0.2 的命令为
+1. 主站链接直接下载最新版安装包。也可在 GitHub 发行页的 Assets 中下载 `VideoProd-Studio-Setup-版本号.exe` 和 `SHA256SUMS.txt`。页面自动生成的 Source code 压缩包不能用于安装。
+2. 安装包暂未进行 Windows 代码签名。请在下载目录用 PowerShell 计算文件的 SHA-256，确认与同版校验清单一致后再运行。核对主站下载的文件时运行
 
    ```powershell
-   Get-FileHash -Algorithm SHA256 -LiteralPath .\VideoProd-Studio-Setup-1.0.2.exe
+   Get-FileHash -Algorithm SHA256 -LiteralPath .\VideoProd-Studio-Setup.exe
    ```
 
 3. 更新前保存工作、等待生成任务结束并退出软件。请备份整个作品目录，包括隐藏的 `.vpk` 文件夹。安装软件不会自动升级作品。
-4. 公开版可在“设置 → 关于”检查更新，无需登录 GitHub。旧内部版用户请先从此页面手动安装一次公开版。若网络暂时无法连接 GitHub，可在其他网络下载校验后离线安装。
+4. 1.0.3 起，软件优先从 ximoai.cn 检查和下载更新，主站不可用时改用 GitHub。1.0.2 公开版可通过“设置 → 关于”从 GitHub 获取本次更新。旧内部版用户或无法连接 GitHub 时，请从主站手动安装一次。
 
 ## 版本与资源
 
